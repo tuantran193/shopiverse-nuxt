@@ -1,0 +1,35 @@
+{
+  "name": "shopiverse",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare && prisma generate",
+    "prisma:generate": "prisma generate",
+    "prisma:seed": "prisma db seed"
+  },
+  "dependencies": {
+    "@nuxt/icon": "^2.1.0",
+    "@prisma/client": "^6.19.0",
+    "nuxt": "^4.2.1",
+    "nuxt-icons": "^4.0.0",
+    "vue": "^3.5.22",
+    "vue-router": "^4.6.3"
+  },
+  "prisma": {
+    "seed": "tsx prisma/seed.js"
+  },
+  "devDependencies": {
+    "@nuxtjs/supabase": "^2.0.1",
+    "@tailwindcss/vite": "^4.1.17",
+    "dotenv": "^17.2.3",
+    "flowbite": "^3.1.2",
+    "prisma": "^6.19.0",
+    "stripe": "^19.3.0",
+    "tailwindcss": "^4.1.17",
+    "tsx": "^4.20.6"
+  }
+}
